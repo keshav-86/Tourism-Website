@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Tourism Website </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="#" style="margin-left: 120px;">
+            <span style="color: white;">Travel</span><span style="color: orange;">PAGLU..</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item ">
+                    <a class="nav-link " href="Home.html">Home <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="destination.html">Destination</a>
+                </li>
+                <!--  -->
+                <li class="nav-item">
+                    <a class="nav-link" href="packages.html">Packages</a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link" href="booking.html">Bookings</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact us</a>
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- Middle -->
+
+    <div class="container">
+
+        <h1 style="font-size: 80px;">Your Bookings</h1>
+        <p style="font-size: 20px;">Manage your travel plans with ease</p>
+
+        <div class="container1">
+            <h2>Upcoming Trips</h2>
+            <div class="card-deck my-4">
+                <div class="card">
+                    <img src="dest1.png" height="250px" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Jaipur</h5>
+                        <p class="card-text">Nov 07 - Nov 10</p>
+                        <p class="card-text"> Hotel Palace</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary w-100" data-toggle="modal" data-target="#book1Scrollable"> View
+                            Details</button>
+                    </div>
+                </div>
+                <div class=" card">
+                    <img src="dest7.png " height="250px" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title"> Delhi</h5>
+                        <p class="card-text">Dec 17 - Dec 22</p>
+                        <p class="card-text"> Hotel Raddisson</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary w-100" data-toggle="modal" data-target="#book2Scrollable"> View
+                            Details</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="dest4.png" height="250px" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Udaipur</h5>
+                        <p class="card-text">Feb 12 - Feb 16</p>
+                        <p class="card-text"> Hotel Jheel</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary w-100" data-toggle="modal" data-target="#book3Scrollable"> View
+                            Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="conatiner2">
+            <h2>Past Trips</h2>
+            <div class="row my-4">
+                <div class="col-md-4">
+                    <div class="card mb-4">
+                        <img src="thumb2.png" height="250px" width="100%" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Rishikesh</h5>
+                            <p class="card-text">July 24 - July 28</p>
+                            <p class="card-text">Hotel Jaanki</p>
+                        </div>
+                        <div class="card-footer">
+                            <button class="btn btn-primary w-100" data-toggle="modal"
+                                data-target="#book4Scrollable">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!--  Modals -->
+
+        <!-- Button trigger modal -->
+        <!-- <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#book1Scrollable">
+            Launch demo modal
+        </button> -->
+
+        <!-- Modal -->
+        <div class="modal fade" id="book1Scrollable" tabindex="-1" role="dialog" aria-labelledby="book1ScrollableTitle"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-scrollable" role="document">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <div class="card bg-light text-white">
+                            <img src="dest1.png" height="200px" width="600px" class="card-img" alt="...">
+                            <div class="card-img-overlay">
+                                <h2 class="card-title">Booking Details</h2>
+                                <h3 class="card-text"> Jaipur </h3>
+                                <h3 class="card-text"> Feb 12 - Feb 16 2025</h3>
+
+                            </div>
+                        </div>
+                        <div class="container2 my-4">
+                            <div class="row mb-3">
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Traveller</div>
+                                    <div>Raju Rastogi</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Package</div>
+                                    <div>Jaipur Package</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">No. of Person</div>
+                                    <div>3</div>
+                                </div>
+                            </div>
+                            <div class="row mb-3">
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Total Cost</div>
+                                    <div> ₹9,499</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Booking ID</div>
+                                    <div>GHYT1256</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Payment Status</div>
+                                    <div>Paid</div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="book2Scrollable" tabindex="-1" role="dialog" aria-labelledby="book2ScrollableTitle"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-scrollable" role="document">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <div class="card bg-light text-white">
+                            <img src="dest7.png" height="200px" width="600px" class="card-img" alt="...">
+                            <div class="card-img-overlay">
+                                <h2 class="card-title">Booking Details</h2>
+                                <h3 class="card-text"> Delhi </h3>
+                                <h3 class="card-text"> Dec 17 - Dec 22 2025</h3>
+
+                            </div>
+                        </div>
+                        <div class="container2 my-4">
+                            <div class="row mb-3">
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Traveller</div>
+                                    <div>vineet</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Package</div>
+                                    <div>Delhi Package</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">No. of Person</div>
+                                    <div>4</div>
+                                </div>
+                            </div>
+                            <div class="row mb-3">
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Total Cost</div>
+                                    <div> ₹14,999</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Booking ID</div>
+                                    <div>GFLTT1996</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Payment Status</div>
+                                    <div>Paid</div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="book3Scrollable" tabindex="-1" role="dialog" aria-labelledby="book3ScrollableTitle"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-scrollable" role="document">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <div class="card bg-light text-white">
+                            <img src="dest4.png" height="200px" width="600px" class="card-img" alt="...">
+                            <div class="card-img-overlay">
+                                <h2 class="card-title">Booking Details</h2>
+                                <h3 class="card-text"> Udaipur </h3>
+                                <h3 class="card-text"> Feb 12 - Feb 16 2026</h3>
+                            </div>
+                        </div>
+                        <div class="container2 my-4">
+                            <div class="row mb-3">
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Traveller</div>
+                                    <div>Mahendra Pratap</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Package</div>
+                                    <div>Udaipur Package(Luxury)</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">No. of Person</div>
+                                    <div>2</div>
+                                </div>
+                            </div>
+                            <div class="row mb-3">
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Total Cost</div>
+                                    <div> ₹14,999</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Booking ID</div>
+                                    <div>KJLUT8976</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Payment Status</div>
+                                    <div>Pending</div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="book4Scrollable" tabindex="-1" role="dialog" aria-labelledby="book4ScrollableTitle"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-scrollable" role="document">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <div class="card bg-light text-white">
+                            <img src="thumb2.png" height="200px" width="600px" class="card-img" alt="...">
+                            <div class="card-img-overlay">
+                                <h2 class="card-title"> Previous Booking Details</h2>
+                                <h3 class="card-text"> Rishikesh </h3>
+                                <h3 class="card-text"> July 24 - July 28 2025</h3>
+                            </div>
+                        </div>
+                        <div class="container2 my-4">
+                            <div class="row mb-3">
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Traveller</div>
+                                    <div>Mahendra Pratap</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Package</div>
+                                    <div>Rishikesh Package</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">No. of Person</div>
+                                    <div>3</div>
+                                </div>
+                            </div>
+                            <div class="row mb-3">
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Total Cost</div>
+                                    <div> ₹8,999</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Booking ID</div>
+                                    <div>KJLUT8976</div>
+                                </div>
+                                <div class="col-md-4 themed-grid-col">
+                                    <div style="font-weight: 500; margin-bottom: 2px;">Payment Status</div>
+                                    <div>Cleared</div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <footer class="container">
+        <p class="float-right"> By Keshav</p>
+        <p>© 2025-2026 TravelPAGLU, Pvt. Ltd. <a href="##">Privacy</a> <a href="##">Terms</a></p>
+    </footer>
+
+
+
+
+
+    <!-- Scripts (must be at end of body) -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>

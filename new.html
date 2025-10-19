@@ -1,0 +1,244 @@
+<div class="modal fade" id="booknowModal" data-backdrop="static" tabindex="-1" role="dialog"
+    aria-labelledby="booknowModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header" style="background-color: cadetblue;">
+                <h5 class="modal-title" id="booknowModalLabel">
+                    <span style="color: white;">Travel</span>
+                    <span style="color: orange;">PAGLU..</span>
+                </h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form class="form-signin">
+                    <h2 class="h3 mb-3 font-weight-normal">Book Your Destination</h2>
+                    <div class="form-row align-items-center">
+                        <div class="col-auto">
+                            <label class="sr-only" for="inlineFormInput">Enter Source</label>
+                            <input type="text" class="form-control mb-2" id="inlineFormInput"
+                                placeholder="Enter source">
+                        </div>
+                        <div class="col-auto">
+                            <label class="sr-only" for="inlineFormInput">Enter Destination</label>
+                            <input type="text" class="form-control mb-2" id="inlineFormInput"
+                                placeholder="Enter Destination">
+                        </div>
+                    </div>
+                    <label class="my-1 mr-2" for="inlineFormCustomSelectPref" style="font-size: 15px;">No. of
+                        Peoples :</label>
+                    <select class="custom-select my-1 mr-sm-2" id="inlineFormCustomSelectPref" style="width: 150px;">
+                        <option selected>Choose...</option>
+                        <option value="1">One</option>
+                        <option value="2">Two</option>
+                        <option value="3">Three</option>
+                        <option value="4">Four</option>
+                        <option value="5">Five</option>
+                        <option value="5+">More than Five..</option>
+                    </select>
+                    <form>
+                        <div class="form-row">
+                            <div class="col-md-6 mb-3">
+                                <label for="validationServer01">First name</label>
+                                <input type="text" class="form-control is-valid" id="validationServer01" value="Keshav"
+                                    required>
+                                <div class="valid-feedback">
+                                    Looks good!
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="validationServer02">Last name</label>
+                                <input type="text" class="form-control is-valid" id="validationServer02" value="Verma"
+                                    required>
+                                <div class="valid-feedback">
+                                    Looks good!
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="col-md-4 mb-3">
+                                <label for="validationServer03">City</label>
+                                <input type="text" class="form-control is-invalid" id="validationServer03" required>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <label for="validationServer04">State</label>
+                                <select class="custom-select is-invalid" id="validationServer04" required>
+                                    <option selected disabled value="">Choose...</option>
+                                    <option>Uttar Pradesh </option>
+                                    <option>Rajasthan</option>
+                                    <option>Haryana</option>
+                                    <option>Madhya Pradesh</option>
+                                    <option>Others</option>
+                                </select>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <label for="validationServer05">Zip</label>
+                                <input type="text" class="form-control is-invalid" id="validationServer05" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="form-check">
+                                <input class="form-check-input is-invalid" type="checkbox" value="" id="invalidCheck3"
+                                    required>
+                                <label class="form-check-label" for="invalidCheck3">
+                                    Agree to terms and conditions
+                                </label>
+                                <div class="invalid-feedback">
+                                    You must agree before submitting.
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" type="submit">Make Payment</button>
+                    </form>
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal"
+                        style="margin-left: 400px;">Close</button>
+                </form>
+                <script>
+                    // Example starter JavaScript for disabling form submissions if there are invalid fields
+                    (function () {
+                        'use strict';
+                        window.addEventListener('load', function () {
+                            // Fetch all the forms we want to apply custom Bootstrap validation styles to
+                            var forms = document.getElementsByClassName('needs-validation');
+                            // Loop over them and prevent submission
+                            var validation = Array.prototype.filter.call(forms, function (form) {
+                                form.addEventListener('submit', function (event) {
+                                    if (form.checkValidity() === false) {
+                                        event.preventDefault();
+                                        event.stopPropagation();
+                                    }
+                                    form.classList.add('was-validated');
+                                }, false);
+                            });
+                        }, false);
+                    })();
+                </script>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- PAYMENT MODAL  -->
+    <div class="modal fade" id="payment" data-backdrop="static" tabindex="-1" role="dialog"
+        aria-labelledby="paymentLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="payment">
+                        <span style="color: blue">Pay</span><span style="color: rgb(24, 148, 190);">Pal</span>
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-row">
+                        <div class="form-group col-md-6">
+                            <label for="inputEmail4">Amount to be Paid:</label>
+                            <input type="num" class="form-control" id="inputEmail4">
+                        </div>
+                    </div>
+                    <div class="row align-items-center">
+                        <p class="mb-0" style="margin-left: 12px; margin-right: 10px;">Payment Mode:</p>
+
+                        <div>
+                            <div class="form-check form-check-inline my-2" style="margin-left: 18px;">
+                                <input class="form-check-input" type="radio" name="paymentMode" id="radio1"
+                                    value="card">
+                                <label class="form-check-label" for="radio1">Credit/Debit Card</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="paymentMode" id="radio2"
+                                    value="netbanking">
+                                <label class="form-check-label" for="radio2">Net Banking</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="paymentMode" id="radio3" value="upi">
+                                <label class="form-check-label" for="radio3">UPI Payment</label>
+                            </div>
+                        </div>
+
+                        <p style="margin-left: 22px; font-size: 10px;">“We accept only card at this time”</p>
+                    </div>
+                    <div>
+                        <h4>Card Details</h4>
+                    </div>
+                    <div class="row align-items-center">
+                        <p class="mb-0" style="margin-left: 12px; margin-right: 10px;">Card Type:</p>
+
+                        <div>
+                            <div class="form-check form-check-inline my-2" style="margin-left: 18px;">
+                                <input class="form-check-input" type="radio" name="paymentMode" id="radio1"
+                                    value="card">
+                                <label class="form-check-label" for="radio1">Credit</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="paymentMode" id="radio2"
+                                    value="netbanking">
+                                <label class="form-check-label" for="radio2">Debit</label>
+                            </div>
+                        </div>
+                    </div>
+                    <form>
+                        <div class="form-row">
+                            <div class="col-md-12 mb-3">
+                                <label for="validationServer01">Card Number:</label>
+                                <input type="text" class="form-control is-valid" id="validationServer01"
+                                    value="14527 27728" required>
+                                <div class="valid-feedback">
+                                    Looks good!
+                                </div>
+                            </div>
+                            <div class="col-md-12 mb-3">
+                                <label for="validationServer02">Card Holder Name:</label>
+                                <input type="text" class="form-control is-valid" id="validationServer02" value="verma"
+                                    required>
+                                <div class="valid-feedback">
+                                    Looks good!
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Understood</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Payment Modal -->
+    <div class="modal fade" id="paymentModal" tabindex="-1" role="dialog" aria-labelledby="paymentModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header" style="background-color: cadetblue;">
+                    <h5 class="modal-title" id="paymentModalLabel">
+                        <span style="color: white;">Travel</span>
+                        <span style="color: orange;">PAGLU..</span>
+                    </h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <h2 class="h3 mb-3 font-weight-normal">Payment Confirmation</h2>
+                    <p class="lead">Thank you for your booking!</p>
+                    <p>Your payment has been successfully processed. We’ve sent you a confirmation email with your
+                        booking
+                        details.</p>
+                    <p class="text-muted">We hope you have an amazing journey!</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
